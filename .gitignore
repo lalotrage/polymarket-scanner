@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# logs / tmp
+*.log
+tmp/
+
+# secrets
+.env
+.env.*
+*secret*
+*token*
+*auth*
+
+# node
+node_modules/
+dist/
+coverage/
+.nyc_output/
